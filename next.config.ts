@@ -1,9 +1,5 @@
-/** @type {import('next').NextConfig} */
- 
-const nextConfig = {
-  experimental: {
-    ppr: 'incremental',
-  },
-};
- 
+import type { NextConfig } from "next";
+
+const nextConfig: NextConfig = {};
+
 export default nextConfig;

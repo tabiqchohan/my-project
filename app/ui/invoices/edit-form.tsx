@@ -11,9 +11,6 @@ import Link from 'next/link';
 import { Button } from '@/app/ui/button';
 import { updateInvoice } from '@/app/lib/actions';
 
-// Passing an id as argument won't work
-<form action={updateInvoice(id)}></form>
-
 export default function EditInvoiceForm({
   invoice,
   customers,
@@ -25,8 +22,6 @@ export default function EditInvoiceForm({
 
   return (
     <form action={updateInvoiceWithId}>
-
-    
       <div className="rounded-md bg-gray-50 p-4 md:p-6">
         {/* Customer Name */}
         <div className="mb-4">
